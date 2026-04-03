@@ -1,1 +1,2 @@
-# T-cnica-del-Grabado-Art-stico
+# Técnica-del-Grabado-Artístico
+En un principio, el grabado fue tan sólo un procedimiento para reproducir y multiplicar con fidelidad un dibujo, un texto o un ornamento, con el fin de favorecer su difusión gráfica. Posteriormente fue utilizado por los artistas, que hallaron en el mismo un nuevo medio de expresión. Se clasifica en grabado en relieve y grabado en hueco. El primero, se ejecuta sobre madera y consiste en desbastar ésta con una herramienta apropiada, en torno de los trazos o superficies que se van a reproducir, a fin de que las partes que se dejan sobresalientes, impregnadas de tinta o materia colorante, se impriman por presión sobre una hoja de papel. 
